@@ -1,0 +1,78 @@
+body{
+
+font-family: Arial, Helvetica, sans-serif;
+background-color:#f4f6f9;
+margin:0;
+line-height:1.6;
+
+}
+
+header{
+
+background:#2c3e50;
+color:white;
+text-align:center;
+padding:30px;
+
+}
+
+header h1{
+
+margin-bottom:10px;
+
+}
+
+.container{
+
+width:90%;
+max-width:1000px;
+margin:auto;
+padding:20px;
+
+}
+
+.bloc{
+
+background:white;
+margin:20px 0;
+padding:25px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+
+}
+
+h2{
+
+color:#2c3e50;
+border-bottom:2px solid #eee;
+padding-bottom:10px;
+
+}
+
+ul{
+
+margin-left:20px;
+
+}
+
+.avantages{
+
+border-left:5px solid green;
+
+}
+
+.inconvenients{
+
+border-left:5px solid rgb(0, 255, 213);
+
+}
+
+footer{
+
+background:#2c3e50;
+color:white;
+text-align:center;
+padding:15px;
+margin-top:30px;
+
+}
